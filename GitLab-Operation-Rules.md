@@ -1,7 +1,33 @@
 # Naming / Operation Rules
 ## Branch
-- Follow git-flow rules.
-- master/develop/feature/release/hotfix
+- Follow git-flow rules.  
+![](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F53309%2F06140121-a0b6-427f-c149-6858c149738e.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=ad570ed30807a4971b82546f6c4f8892)
+
+### Branch set in git-flow
+#### master
+**Branch name: master**
+Branch to manage codes that are ready to deliver or released codes.
+Nobody is allowed to directly edit this branch.
+
+#### develop
+**Branch name: develop**
+Branch to manage in-develop codes.
+Nobody is allowed to directly edit this branch.
+
+#### feature
+Branch to manage main developing tasks.
+All feature branches are to be created from develop branch, and merged into develop branch.
+
+#### release
+Branch to manage release tasks.
+All updates for release, such as updating version info, should be done in this branch.
+All release branches are to be created from develop branch, and merged into BOTH develop and master branch. 
+
+#### hot-fix
+Branch for urgent bug-fix and updates of released version.
+All hot-fix branches are to be created from master branch, and merged into BOTH develop and master branch. 
+
+
 - branch-name : <branch-type>/<issue#>-<issue-content>
 ## Issue
 - 1 issue 1 branch
