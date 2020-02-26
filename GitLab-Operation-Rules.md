@@ -1,11 +1,11 @@
 The most recommended workflow in most project using Git, is git-flow.
 
 # Git-flow
-![](https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F53309%2F06140121-a0b6-427f-c149-6858c149738e.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=ad570ed30807a4971b82546f6c4f8892)
+<img src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-image-store.s3.amazonaws.com%2F0%2F53309%2F06140121-a0b6-427f-c149-6858c149738e.png?ixlib=rb-1.2.2&auto=format&gif-q=60&q=75&s=ad570ed30807a4971b82546f6c4f8892" width="400">
 
 # Naming / Operation Rules
-In using git-flow, there are some rules that needs to be followed.
-Especially for branches.
+In using git-flow, there are some rules that needs to be followed.  
+Especially for branches.  
 
 ## Branch
 ### master
@@ -36,8 +36,28 @@ Branch for urgent bug-fix and updates of released version.
 All hot-fix branches are to be created from master branch, and merged into BOTH develop and master branch.   
 
 
-- branch-name : <branch-type>/<issue#>-<issue-content>
 ## Issue
+Issue is basically "tasks" for project.  
+Whenever there is new tasks, new issue must be created in GitLab.  
+And within each issue, there are several rules that must be followed to manage issues.  
+
+### Keep title clear
+Is the issue content understandable with just title?  
+Make sure EVERYBODY (including non-developer, non-team member) can understand what the issue is.
+
+### Keep the content clear with info
+Is the issue content clear with enough information?  
+EVERYBODY needs to be able to understand "what the problem is", "what the goal is" and "how it can be achieved".
+
+### Clarify related issue
+For issue that are related with other issue, clarify it with writing "Related: #<issue-number>" within description.
+So everybody can know that issue is related with the specified issue.
+
+### Set assignee
+Issue is basically TODO list.  
+So when making issue, make sure assignee is set.  
+IF the PIC is not decided yet, assignee can be left empty.
+
 - 1 issue 1 branch
 - If issue is related with other issue, add “related: #<issue#>
 - Always write content of issue. All reference, concerns, goals must be clear.
