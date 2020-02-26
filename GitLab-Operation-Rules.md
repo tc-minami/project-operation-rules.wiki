@@ -34,6 +34,12 @@ All release branches are to be created from develop branch, and merged into BOTH
 **Branch name: hotfix/<issue-number>**  
 Branch for urgent bug-fix and updates of released version.  
 All hot-fix branches are to be created from master branch, and merged into BOTH develop and master branch.   
+A
+## Commits
+When you make any updates with codes/files, you will need to commit your changes, and then push to server.
+Every commit MUST have comment that can understand the change, and have "#<issue-number>" at the end to link with each issue.
+
+Example: "Update BaseUnit members to match new spec updates #10"
 
 
 ## Issue
@@ -58,12 +64,19 @@ Issue is basically TODO list.
 So when making issue, make sure assignee is set.  
 IF the PIC is not decided yet, assignee can be left empty.
 
-- 1 issue 1 branch
-- If issue is related with other issue, add “related: #<issue#>
-- Always write content of issue. All reference, concerns, goals must be clear.
-- When starting issue, comment “/estimate <○h>“
-- When closing issue, comment “/spend <○h>”
-- 
+### Managing estimate and actual spent time.
+In GitLab, estimate can be registered by adding following comment.
+- “/estimate <○h>“
+And also spent time can be added on every time adding following comment.
+- “/spend <○h>”
+
+## Pull Request
+Pull request is a request for reviewing and merging branches.
+When pull request is made and assignee is set, reviewer is expected to check all code diffs, comment if any update or checks are needed, and merge if the code is perfect and ready for merge.
+Also in pull request, there are several rules that must be followed.
+
+
+---
 
 # Words
 ## Git
