@@ -75,6 +75,19 @@ Pull request is a request for reviewing and merging branches.
 When pull request is made and assignee is set, reviewer is expected to check all code diffs, comment if any update or checks are needed, and merge if the code is perfect and ready for merge.
 Also in pull request, there are several rules that must be followed.
 
+### Set assignee
+Since pull request is request for review and merge, you MUST set assignee every time.
+
+### Clarify linked issue
+Pull request should be based on 1 issue.
+So for each pull request, it must be clarified "which issue this pull request is linked to" and "which issue this pull request will close".
+
+To specify these, add following contents to pull request description.
+#### Related Issue
+Related: #<issue-number>
+
+#### Closes Issue
+Closes: #<issue-number>
 
 ---
 
