@@ -3,6 +3,10 @@ In git, there are many commands and options available.
 But it will be very hard for new users to learn ALL commands.
 So in this document, I will only list up commands and options that are frequently used in development.
 
+For widows user, please install Ubuntu terminal or GitBash.
+(Ubuntu terminal is more preferred since it supports more linux commands.)
+https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
+
 ## Project Flow
 Before we go in detail of command, I will share the basic flow of project.
 
